@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Birthday Wishes</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f4ff;
+      padding: 20px;
+      text-align: center;
+    }
+    .container {
+      max-width: 500px;
+      margin: auto;
+      background: white;
+      padding: 20px;
+      border-radius: 20px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+    }
+    button {
+      margin: 10px 0;
+      padding: 10px 20px;
+      font-size: 16px;
+      border: none;
+      border-radius: 8px;
+      background: #7b4dff;
+      color: white;
+      cursor: pointer;
+    }
+    button:hover { background: #6536e6; }
+    #messageBox {
+      margin-top: 20px;
+      padding: 15px;
+      background: #f1ecff;
+      border-radius: 10px;
+      font-size: 18px;
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <h2> Happy Birthday, Smity! </h2>
+    <p>Click the buttons to explore your surprise!</p>
+
+    <button onclick="showMessage('wish')"> Birthday Wish</button>
+    <button onclick="showMessage('special')"> Why You’re Special</button>
+    <button onclick="showMessage('vibes')"> Positive Vibes</button>
+
+    <div id="messageBox"></div>
+  </div>
+
+  <script>
+    function showMessage(type) {
+      const box = document.getElementById('messageBox');
+      let text = '';
+
+      if (type === 'wish') {
+        text = "Happy Birthday, Smity!  Your the best and perfect girl I have ever met… even words can’t describe you  You look gorgeous, and not just that—your heart is very kind. I’m so lucky to meet you. WISHING YOU A VERY HAPPY BIRTHDAY SMITY  (Sleepyhead )";
+      }
+      else if (type === 'special') {
+        text = "You’re someone who brings calmness, warmth, and good energy into people’s lives without even trying. Talking with you makes my day special.";
+      }
+      else if (type === 'vibes') {
+        text = "Nuv na life ki chala positive vibes isthav… even a single message from you makes the whole day feel better.";
+      }
+
+      box.style.display = 'block';
+      box.innerText = text;
+    }
+  </script>
+</body>
+</html>
